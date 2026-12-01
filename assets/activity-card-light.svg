@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="210" viewBox="0 0 760 210"
      role="img"
-     aria-label="贡献跑酷：2025.11 至 2026.11，共 641 次贡献，当前连击 0 天，最长连击 9 天">
-  <title>贡献跑酷 2025.11 – 2026.11</title>
+     aria-label="贡献跑酷：2025.11 至 2026.12，共 641 次贡献，当前连击 0 天，最长连击 9 天">
+  <title>贡献跑酷 2025.11 – 2026.12</title>
 
   <style>
     .motion { display: inline; }
@@ -432,7 +432,7 @@
     <text x="262" y="40" font-size="15" font-weight="600" fill="#B45309">0<tspan font-size="8" font-weight="400" fill="#7C6A4E" dx="3">天</tspan></text>
 
     <text x="734" y="18" font-size="7.5" letter-spacing="2.6" fill="#7C6A4E" text-anchor="end">LAP</text>
-    <text x="734" y="34" font-size="9" fill="#7C6A4E" text-anchor="end">2025.11 — 2026.11</text>
+    <text x="734" y="34" font-size="9" fill="#7C6A4E" text-anchor="end">2025.11 — 2026.12</text>
     <rect x="560.0" y="46.0" width="174.0" height="3" rx="1.5" fill="#E7CFA0"/>
     <rect x="560.0" y="44.8" width="3" height="5.4" rx="1.5" fill="#B45309">
       <animateTransform attributeName="transform" type="translate"
